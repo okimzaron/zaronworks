@@ -1,1 +1,1 @@
-guys idk how to use github so im just having claude do it for me 😭 
+Claude used to push to github only.
